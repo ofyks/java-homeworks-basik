@@ -1,5 +1,5 @@
 public class ShoppingCart {
-
+//ДЗ
     public static void main(String[] args) {
         String[] items = {"Кроссовки", "Футболка", "Рюкзак", "Джинсы", "Носки"};
         double[] prices = {1990.0, 450.0, 3200.0, 890.0, 150.0};
